@@ -1,0 +1,8 @@
+feature block,model,best hyper-parameters,CV average precision,CV sd,threshold (max OOF balanced accuracy),OOF balanced accuracy
+Demographics + country,Logistic regression,{'model__C': 0.1},0.49528074648955733,0.006482347985539759,0.36,0.6093477189065695
+Demographics + country,Random forest,"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 50}",0.4876802951996271,0.006488239556241323,0.36,0.60416140932877
+Wider attitudes + country,Logistic regression,{'model__C': 0.1},0.45778382318867006,0.005997878345492565,0.36,0.587243348363707
+Wider attitudes + country,Random forest,"{'model__max_features': 0.5, 'model__min_samples_leaf': 50}",0.4563792885440009,0.0065788990240335035,0.36,0.5884212090814469
+Both blocks + country,Logistic regression,{'model__C': 0.1},0.5054482836886786,0.0048597993551926484,0.35,0.6138615008401264
+Both blocks + country,Random forest,"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 20}",0.4967460282296307,0.00832541705016527,0.37,0.6126203051037113
+Country only (control),Logistic regression,{'model__C': 0.1},0.43625961345802133,0.0006272050063668817,0.35,0.5743055374698143

@@ -1,0 +1,13 @@
+variable,question,countries asked,not asked / not recorded in,individual DK/Refused among those asked (%),decision
+trust_people,Q104 interpersonal trust,24,,1.3,used: wider attitudes ('other people')
+econ_sit,Q1 national economic situation,24,,0.8,used: wider attitudes ('economy')
+intthreat_econcondition,Q24b global economy a threat,24,,2.6,used: wider attitudes ('economy')
+intthreat_climatechange,Q24a climate change a threat,24,,1.8,used: wider attitudes ('climate')
+intthreat_misinfo,Q24d false information online a threat,24,,1.5,used: wider attitudes ('misinformation')
+political_scale2,Q101a left–right self-placement,19,"India, Indonesia, Japan, Kenya, South Korea",8.0,not in primary blocks: 19 countries; different scale in Japan and South Korea; added in §5.11
+political_scale3,Q101b progressive–conservative,2,22 countries,4.1,not used: Japan and South Korea only
+internetfreq,Q105 internet use,23,Australia,0.4,not in primary blocks: not asked in Australia; added in §5.11
+urbanicity,urbanicity (sample frame),8,16 countries,0.0,not used: recorded for 8 countries
+climate_concern,Q40 climate harm concern (Q38–Q43 module),9,15 countries,1.3,not used: 9 middle-income countries only
+d_income_<country>,Q97 household income,23,Australia,7.9,alternative only (§5.10): not released for Australia
+d_educ_<country>,Q96 education (harmonised),24,—,0.5,used: demographics

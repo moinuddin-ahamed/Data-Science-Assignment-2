@@ -1,0 +1,36 @@
+country,code,qualification label (.sav),n,Part I ISCED,corrected ISCED,category (Part I → corrected)
+Argentina,1,No formal education (preschool or less),4,1,0,Low → Low
+Argentina,2,Incomplete primary,43,1,0,Low → Low
+Brazil,1,Did not receive formal education,38,1,0,Low → Low
+Brazil,2,Incomplete primary/elementary (1st to 4th grade),119,1,0,Low → Low
+Canada,1,No formal schooling (Preschool or Kindergarten),4,1,0,Low → Low
+France,1,No formal schooling (Preschool or Kindergarten),12,1,0,Low → Low
+Germany,1,"No schooling, did not finish primary school",4,1,0,Low → Low
+Greece,1,No formal schooling (Preschool or Kindergarten),0,1,0,Low → Low
+Greece,2,Partial Primary,4,1,0,Low → Low
+Hungary,1,Has not attended school,0,1,0,Low → Low
+India,1,Illiterate,407,1,0,Low → Low
+India,2,Literate but no formal schooling,158,1,0,Low → Low
+Indonesia,1,No formal schooling (PAUD/TK),2,1,0,Low → Low
+Indonesia,2,Did not finish elementary school (grade 1-5 SD) or Madrasah Ibtidaiyah,44,1,0,Low → Low
+Israel,1,No formal schooling (Preschool or Kindergarten),10,1,0,Low → Low
+Italy,1,No educational qualifications,1,1,0,Low → Low
+Japan,1,No formal schooling (Preschool or Kindergarten),0,1,0,Low → Low
+Kenya,1,No formal education,8,1,0,Low → Low
+Kenya,2,Early childhood development programme (ECD),4,1,0,Low → Low
+Mexico,1,No formal education,28,1,0,Low → Low
+Mexico,2,Incomplete primary,100,1,0,Low → Low
+Netherlands,1,No formal school (preschool or kindergarten),9,1,0,Low → Low
+Nigeria,1,No formal education,42,1,0,Low → Low
+Nigeria,2,Pre-primary education,8,1,0,Low → Low
+Poland,1,No formal education or incomplete basic,1,1,0,Low → Low
+South Africa,1,No formal education,50,1,0,Low → Low
+South Africa,2,Incomplete primary school,69,1,0,Low → Low
+South Korea,1,No formal schooling/kindergarten,2,1,0,Low → Low
+South Korea,2,Incomplete elementary education,6,1,0,Low → Low
+Spain,1,"No formal education, cannot read or write (illiterate)",5,1,0,Low → Low
+Spain,2,Less than 5 years of schooling / Childhood Education,1,1,0,Low → Low
+Spain,3,Did not finish primary school,10,1,0,Low → Low
+Sweden,1,No formal school (preschool or kindergarten),3,1,0,Low → Low
+Turkey,1,No formal education,9,1,0,Low → Low
+Turkey,2,Incomplete primary school (completed less than 5 grades),21,1,0,Low → Low

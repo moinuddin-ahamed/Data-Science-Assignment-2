@@ -1,0 +1,3 @@
+method,respondents,ARI with k-means,largest cluster (%),"kept together: High trust, led by own country (%)",kept together: Moderate ('some') trust (%),kept together: Low trust in all (%),kept together: Unsure (%)
+k-modes (best of 30 starts),"all 27,582 respondents",0.35169162621480304,49.05010514103401,67.31998295696634,88.13463919846899,57.64538671088476,90.04665629860031
+"hierarchical, average linkage","4,000-respondent sample",0.24300041715941148,62.025,51.12855740922473,91.59727479182438,72.04391891891892,81.30252100840336

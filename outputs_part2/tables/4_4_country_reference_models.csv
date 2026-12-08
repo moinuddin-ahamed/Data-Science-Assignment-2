@@ -1,0 +1,5 @@
+model,test balanced accuracy
+"country only (reference, not a Task A model)",0.46917801266228754
+"country + six AI items (reference, not a Task A model)",0.5119504813010928
+six AI items only: the Task A model (random forest),0.4468309702657402
+majority-class baseline,0.3333333333333333

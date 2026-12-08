@@ -1,0 +1,12 @@
+comparison,ΔAP,ΔAP 95% CI,AP verdict,ΔBA,ΔBA 95% CI,BA verdict
+Logistic regression: Demographics − Wider attitudes (both + country),0.03581533146354415,"[+0.019, +0.052]",resolved,0.012681214329996138,"[-0.001, +0.026]",unresolved
+Logistic regression: Both − Demographics (value added by attitudes),0.009666644678773262,"[+0.003, +0.016]",resolved,0.008108876511567553,"[+0.000, +0.016]",resolved
+Logistic regression: Both − Wider attitudes (value added by demographics),0.045481976142317415,"[+0.032, +0.059]",resolved,0.02079009084156369,"[+0.009, +0.032]",resolved
+Logistic regression: Demographics + country − country only,0.05864649081080592,"[+0.045, +0.072]",resolved,0.023674759074659324,"[+0.013, +0.034]",resolved
+Logistic regression: Wider attitudes + country − country only,0.022831159347261765,"[+0.015, +0.032]",resolved,0.010993544744663186,"[+0.003, +0.020]",resolved
+Random forest: Demographics − Wider attitudes (both + country),0.042018426852798774,"[+0.025, +0.059]",resolved,0.020804235581862063,"[+0.007, +0.034]",resolved
+Random forest: Both − Demographics (value added by attitudes),0.003402822792677951,"[-0.004, +0.011]",unresolved,0.002377680327252829,"[-0.006, +0.010]",unresolved
+Random forest: Both − Wider attitudes (value added by demographics),0.045421249645476724,"[+0.031, +0.061]",resolved,0.023181915909114892,"[+0.010, +0.035]",resolved
+Random forest: Demographics + country − country only,0.056900655522689136,"[+0.043, +0.072]",resolved,0.026119121749033525,"[+0.015, +0.037]",resolved
+Random forest: Wider attitudes + country − country only,0.014882228669890363,"[+0.006, +0.025]",resolved,0.005314886167171462,"[-0.003, +0.015]",unresolved
+Logistic regression: Demographics − Wider attitudes (no country control),0.059418750900477935,"[+0.041, +0.078]",resolved,0.04770025719179216,"[+0.032, +0.064]",resolved

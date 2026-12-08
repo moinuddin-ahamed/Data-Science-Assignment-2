@@ -1,0 +1,25 @@
+country,variable,brackets,lowest bracket,highest bracket,'no income' code → 0,missing codes,order checked,DK/Ref (n),not released (n)
+Canada,d_income_canada,11,"Up to $25,000","More than $155,000",,98/99,True,120,0
+France,d_income_france,10,"From 0 to 1,000 euros per month","More than 4,650 euros per month",,98/99,True,52,0
+Germany,d_income_germany,10,"0 to 1,000 euros per month","More than 5,000 euros",,98/99,True,71,0
+Greece,d_income_greece,10,450 euros or less,"More than 2,500 euros",,98/99,True,28,0
+Hungary,d_income_hungary,13,"0 to 150,000 HUF","More than 800,000 HUF",,98/99,True,72,0
+Italy,d_income_italy,10,500 euros or less,"More than 4,000 euros",,98/99,True,151,0
+Netherlands,d_income_netherlands,9,"0 to 1,600 euros per month","More than 5,800 euros",,98/99,True,85,0
+Poland,d_income_poland,10,"2,500 or less PLN per month","More than 14,000 PLN",,98/99,True,138,0
+Spain,d_income_spain,12,Up to 750 Euros per month,"More than 4,500 Euros",,98/99,True,83,0
+Sweden,d_income_sweden,12,"Up to 12,000 kronor per month","More than 70,000 kronor",,98/99,True,20,0
+UK,d_income_uk_year / _month / _week,12,"£6,500 or less per year","More than £96,000",,98/99,True,191,0
+Australia,— (none in public file),0,,,,,,0,1829
+India,d_income_india,10,"Up to Rs. 1,500 per month","Rs. 40,001 and above",,98/99,True,198,0
+Indonesia,d_income_indonesia,12,"Rp 500,000 monthly or less","More than Rp 10,000,000",,98/99,True,3,0
+Japan,d_income_japan,12,"Less than 1,000,000 yen","More than 10,000,000 yen",,98/99,True,167,0
+South Korea,d_income_skorea,12,"Up to 1,000,000 Won","8,000,001 Won or more",,98/99,True,95,0
+Israel,d_income_israel,9,"Up to 5,000 NIS per month","Over 20,000 NIS",,98/99,True,137,0
+Turkey,d_income_turkey,12,"Up to 11,400 TRY per month","41,401 TRY or more",,98/99,True,78,0
+Kenya,d_income_kenya,12,"0 - 400 shillings per month (0 – 4,800 per year)","40,001 or more shillings per month (480,001 or more per year)",,98/99,True,23,0
+Nigeria,d_income_nigeria,11,"N0 - 5,000","Above N100,000",,98/99,True,71,0
+South Africa,d_income_safrica,11,R1 to R750,"More than R14,000",12,98/99,True,54,0
+Argentina,d_income_argentina,12,Up to and including $150.000,More than $1.500.000,13,98/99,True,99,0
+Brazil,d_income_brazil,12,Up to R$ 600,More than R$ 18.000,13,98/99,True,42,0
+Mexico,d_income_mexico,9,"0 to 1,350 pesos","More than 13,050 pesos",,98/99,True,113,0

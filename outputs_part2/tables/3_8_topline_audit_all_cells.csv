@@ -1,0 +1,193 @@
+question,country,category (codes),published %,source,denominator,n (unweighted),weighting,calculated %,alt: unweighted %,alt: DK/Ref excluded from base %,difference (pp),matches after rounding
+Q30,Canada,A lot (1),41,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",40.8833343271021,42.28515625,40.95819413159139,-0.11666567289790208,True
+Q30,Canada,A little (2),51,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",50.89218592410453,50.9765625,50.98537252815765,-0.10781407589546887,True
+Q30,Canada,Nothing at all (3),8,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",8.04170849611368,6.54296875,8.05643334025096,0.04170849611367977,True
+Q30,Canada,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",0.18277125267970482,0.1953125,,0.18277125267970482,True
+Q30,France,A lot (1),52,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",51.54931361580189,52.18687872763419,51.61088336313233,-0.45068638419810725,True
+Q30,France,A little (2),40,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",39.90461629308919,41.25248508946322,39.95227778400243,-0.095383706910809,True
+Q30,France,Nothing at all (3),8,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",8.42677403702427,6.36182902584493,8.436838852865217,0.42677403702426986,True
+Q30,France,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",0.11929605408463824,0.19880715705765406,,0.11929605408463824,True
+Q30,Germany,A lot (1),51,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",51.41302712936677,52.98210735586481,51.41302712936677,0.41302712936676755,True
+Q30,Germany,A little (2),45,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",44.97788193005399,44.03578528827038,44.97788193005399,-0.02211806994601062,True
+Q30,Germany,Nothing at all (3),4,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",3.6090909405792337,2.982107355864811,3.6090909405792337,-0.39090905942076626,True
+Q30,Germany,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",0.0,0.0,,0.0,True
+Q30,Greece,A lot (1),34,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",33.65204739939435,40.79207920792079,33.86344008851848,-0.3479526006056517,True
+Q30,Greece,A little (2),49,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",48.8364774992965,49.7029702970297,49.14325450407727,-0.16352250070350038,True
+Q30,Greece,Nothing at all (3),17,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",16.887224615913812,9.207920792079207,16.993305407404247,-0.11277538408618781,True
+Q30,Greece,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",0.6242504853953462,0.297029702970297,,-0.3757495146046538,True
+Q30,Hungary,A lot (1),38,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",38.05188004996008,41.17647058823529,38.07899947539723,0.051880049960082886,True
+Q30,Hungary,A little (2),53,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",53.43753115628913,52.64705882352941,53.47561587483222,0.43753115628913264,True
+Q30,Hungary,Nothing at all (3),8,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",8.439369943962818,5.980392156862745,8.445384649770554,0.43936994396281825,True
+Q30,Hungary,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",0.07121884978796349,0.19607843137254902,,0.07121884978796349,True
+Q30,Italy,A lot (1),45,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",45.14722917375967,52.43296921549155,45.18399907575304,0.14722917375966915,True
+Q30,Italy,A little (2),46,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",46.222080155905154,42.70109235352532,46.25972546411933,0.22208015590515373,True
+Q30,Italy,Nothing at all (3),9,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",8.549312521553517,4.667328699106256,8.556275460127628,-0.4506874784464827,True
+Q30,Italy,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",0.0813781487816605,0.19860973187686196,,0.0813781487816605,True
+Q30,Netherlands,A lot (1),46,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",45.894596380595104,48.5,46.02015451297565,-0.10540361940489618,True
+Q30,Netherlands,A little (2),44,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",43.56901191980231,43.6,43.68820773363954,-0.4309880801976931,True
+Q30,Netherlands,Nothing at all (3),10,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",10.263558777355126,7.6,10.291637753384808,0.2635587773551258,True
+Q30,Netherlands,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",0.27283292224748346,0.3,,0.27283292224748346,True
+Q30,Poland,A lot (1),34,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",34.454993322247965,38.22355289421158,34.454993322247965,0.4549933222479652,True
+Q30,Poland,A little (2),53,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",52.799656411976805,52.99401197604791,52.799656411976805,-0.20034358802319474,True
+Q30,Poland,Nothing at all (3),13,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",12.74535026577524,8.78243512974052,12.74535026577524,-0.2546497342247598,True
+Q30,Poland,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",0.0,0.0,,0.0,True
+Q30,Spain,A lot (1),30,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",30.032532321884535,35.36463536463537,30.0724954169818,0.03253232188453481,True
+Q30,Spain,A little (2),56,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",55.65680374566386,55.744255744255746,55.73086403858418,-0.3431962543361422,True
+Q30,Spain,Nothing at all (3),14,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",14.177774744031622,8.791208791208792,14.196640544434024,0.17777474403162152,True
+Q30,Spain,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",0.13288918841999373,0.0999000999000999,,0.13288918841999373,True
+Q30,Sweden,A lot (1),46,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",46.41184847553698,48.35164835164835,46.53356818429098,0.4118484755369778,True
+Q30,Sweden,A little (2),45,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",45.14054730228906,44.15584415584416,45.258932896724644,0.14054730228905754,True
+Q30,Sweden,Nothing at all (3),8,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",8.186030236976992,7.1928071928071935,8.207498918984378,0.1860302369769915,True
+Q30,Sweden,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",0.26157398519699065,0.2997002997002997,,0.26157398519699065,True
+Q30,UK,A lot (1),41,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",40.6852204528972,43.93638170974155,40.88492041238852,-0.31477954710280187,True
+Q30,UK,A little (2),49,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",49.193020030715445,46.71968190854871,49.43447980401968,0.19302003071544505,True
+Q30,UK,Nothing at all (3),10,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",9.633315470325796,9.145129224652088,9.680599783591797,-0.3666845296742043,True
+Q30,UK,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",0.4884440460615595,0.19880715705765406,,0.4884440460615595,True
+Q30,Australia,A lot (1),44,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",43.666707910434596,43.13832695462001,43.72787577409032,-0.3332920895654041,True
+Q30,Australia,A little (2),53,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",53.41526025993036,53.7452159650082,53.490083792847386,0.4152602599303634,True
+Q30,Australia,Nothing at all (3),3,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",2.778148831495063,3.0071077091306724,2.782040433062297,-0.22185116850493714,True
+Q30,Australia,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",0.13988299813998653,0.10934937124111535,,0.13988299813998653,True
+Q30,India,A lot (1),14,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",14.060480882367035,17.263751763046546,17.325175132075078,0.06048088236703464,True
+Q30,India,A little (2),32,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",31.607424713312298,37.48942172073343,38.94633286111521,-0.3925752866877019,True
+Q30,India,Nothing at all (3),35,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",35.48845083465811,31.904090267983076,43.72849200680972,0.48845083465811,True
+Q30,India,DK/Refused (8/9),19,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",18.84364356966256,13.342736248236953,,-0.15635643033743918,True
+Q30,Indonesia,A lot (1),18,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",18.180742338487395,20.645792563600782,18.757318131668427,0.18074233848739496,True
+Q30,Indonesia,A little (2),36,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",35.94799185642685,39.432485322896284,37.088030119551426,-0.05200814357314698,True
+Q30,Indonesia,Nothing at all (3),43,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",42.79739464112877,37.866927592954994,44.15465174878015,-0.20260535887123154,True
+Q30,Indonesia,DK/Refused (8/9),3,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",3.073871163956994,2.054794520547945,,0.07387116395699378,True
+Q30,Japan,A lot (1),53,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",52.58676615043478,54.37375745526839,52.67687629004292,-0.41323384956522347,True
+Q30,Japan,A little (2),36,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",36.34091094085626,34.59244532803181,36.40318296855616,0.3409109408562614,True
+Q30,Japan,Nothing at all (3),11,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",10.901260867915207,10.834990059642147,10.919940741400914,-0.09873913208479301,True
+Q30,Japan,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",0.17106204079373707,0.19880715705765406,,0.17106204079373707,True
+Q30,South Korea,A lot (1),21,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",20.8122679558333,20.825335892514396,20.980593075081536,-0.18773204416670097,True
+Q30,South Korea,A little (2),57,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",57.14640197394498,60.55662188099809,57.608589706069395,0.14640197394498244,True
+Q30,South Korea,Nothing at all (3),21,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",21.23904045597742,18.234165067178505,21.41081721884908,0.2390404559774204,True
+Q30,South Korea,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",0.8022896142443056,0.3838771593090211,,-0.19771038575569444,True
+Q30,Israel,A lot (1),36,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",36.19277883330422,36.67334669338677,36.93568843992329,0.1927788333042173,True
+Q30,Israel,A little (2),44,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",44.166284315653755,43.587174348697395,45.072861759123654,0.1662843156537548,True
+Q30,Israel,Nothing at all (3),18,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",17.629577003702437,17.635270541082164,17.991449800953067,-0.37042299629756315,True
+Q30,Israel,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",2.0113598473395995,2.1042084168336674,,0.011359847339599494,True
+Q30,Turkey,A lot (1),19,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",18.731003536450704,21.946564885496183,20.07090854352394,-0.2689964635492963,True
+Q30,Turkey,A little (2),50,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",49.7552730361854,54.293893129770986,53.31447045664105,-0.24472696381459969,True
+Q30,Turkey,Nothing at all (3),25,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",24.83786715425279,18.893129770992367,26.614620999835022,-0.16213284574720888,True
+Q30,Turkey,DK/Refused (8/9),7,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",6.675856273111086,4.866412213740458,,-0.3241437268889138,True
+Q30,Kenya,A lot (1),12,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",11.669908098830122,13.727359389895138,12.12270144636511,-0.33009190116987774,True
+Q30,Kenya,A little (2),36,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",35.8341161409683,38.79885605338417,37.22448265165685,-0.16588385903170177,True
+Q30,Kenya,Nothing at all (3),49,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",48.76088957055733,45.3765490943756,50.65281590197804,-0.23911042944266825,True
+Q30,Kenya,DK/Refused (8/9),4,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",3.735086189644258,2.0972354623450906,,-0.264913810355742,True
+Q30,Nigeria,A lot (1),17,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",17.450144325296474,18.900675024108004,18.589702106685177,0.4501443252964741,True
+Q30,Nigeria,A little (2),44,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",44.43384451097772,44.93731918997107,47.33553588530622,0.43384451097772114,True
+Q30,Nigeria,Nothing at all (3),32,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",31.985962522554225,30.665380906460943,34.07476200800861,-0.014037477445775437,True
+Q30,Nigeria,DK/Refused (8/9),6,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",6.130048641171594,5.49662487945998,,0.13004864117159443,True
+Q30,South Africa,A lot (1),30,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",29.597849626628367,28.59872611464968,31.39415295637601,-0.40215037337163295,True
+Q30,South Africa,A little (2),31,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",31.005593561716594,29.936305732484076,32.88733333870384,0.0055935617165943086,True
+Q30,South Africa,Nothing at all (3),34,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",33.67478010933817,34.394904458598724,35.71851370492015,-0.32521989066182755,True
+Q30,South Africa,DK/Refused (8/9),6,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",5.721776702316862,7.070063694267516,,-0.27822329768313825,True
+Q30,Argentina,A lot (1),24,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",23.824674823216366,23.476523476523475,23.937765764285807,-0.1753251767836339,True
+Q30,Argentina,A little (2),48,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",48.19970469828757,49.75024975024975,48.42849900520028,0.19970469828756876,True
+Q30,Argentina,Nothing at all (3),28,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",27.503183150037597,26.573426573426573,27.633735230513924,-0.4968168499624035,True
+Q30,Argentina,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",0.47243732845847974,0.1998001998001998,,0.47243732845847974,True
+Q30,Brazil,A lot (1),22,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",21.585485397637527,20.70275403608737,21.76855343715579,-0.4145146023624733,True
+Q30,Brazil,A little (2),47,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",47.10001164089268,46.24881291547958,47.49947019526596,0.10001164089268144,True
+Q30,Brazil,Nothing at all (3),30,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",30.473528203791137,31.908831908831907,30.731976367578234,0.4735282037911368,True
+Q30,Brazil,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",0.8409747576786403,1.1396011396011396,,-0.15902524232135973,True
+Q30,Mexico,A lot (1),19,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",19.426967739501322,18.476190476190478,19.63273882272673,0.42696773950132183,True
+Q30,Mexico,A little (2),53,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",52.693996063714934,53.9047619047619,53.252132608486086,-0.30600393628506595,True
+Q30,Mexico,Nothing at all (3),27,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",26.830934426147387,26.666666666666668,27.115128568787163,-0.16906557385261323,True
+Q30,Mexico,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",1.048101770636345,0.9523809523809524,,0.04810177063634491,True
+Q31,Canada,More excited than concerned (1),9,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",9.050025519790694,8.7890625,9.171447560679917,0.050025519790693806,True
+Q31,Canada,More concerned than excited (2),45,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",44.64130615805686,43.45703125,45.24024794996876,-0.35869384194314335,True
+Q31,Canada,Equally concerned and excited (3),45,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",44.984754729604795,46.6796875,45.58830448935134,-0.015245270395205068,True
+Q31,Canada,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1024,"Pew weight, within country",1.3239135925476675,1.07421875,,0.3239135925476675,True
+Q31,France,More excited than concerned (1),15,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",14.608636393255553,14.015904572564613,14.836510412380628,-0.3913636067444468,True
+Q31,France,More concerned than excited (2),35,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",35.087299178574675,35.089463220675945,35.63461130742998,0.08729917857467484,True
+Q31,France,Equally concerned and excited (3),49,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",48.768164052735656,49.60238568588469,49.52887828018939,-0.23183594726434364,True
+Q31,France,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",1.535900375434101,1.2922465208747516,,-0.46409962456589904,True
+Q31,Germany,More excited than concerned (1),17,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",17.390236597822714,16.898608349900595,17.557461907232835,0.3902365978227138,True
+Q31,Germany,More concerned than excited (2),29,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",28.744032222300984,27.534791252485093,29.02043614901182,-0.25596777769901635,True
+Q31,Germany,Equally concerned and excited (3),53,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",52.91328537481817,54.67196819085487,53.42210194375536,-0.08671462518182693,True
+Q31,Germany,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",0.9524458050581237,0.8946322067594433,,-0.04755419494187629,True
+Q31,Greece,More excited than concerned (1),10,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",10.402664922413601,11.485148514851486,10.766979519354997,0.4026649224136012,True
+Q31,Greece,More concerned than excited (2),47,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",47.43801447601633,42.67326732673267,49.09935426273707,0.4380144760163276,True
+Q31,Greece,Equally concerned and excited (3),39,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",38.775692014866664,43.86138613861386,40.13366621790792,-0.22430798513333627,True
+Q31,Greece,DK/Refused (8/9),3,Topline p. 48,"all respondents, DK/Ref in base",1010,"Pew weight, within country",3.383628586703404,1.9801980198019802,,0.38362858670340394,True
+Q31,Hungary,More excited than concerned (1),18,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",18.13819578970035,17.745098039215687,18.496957217933716,0.13819578970035096,True
+Q31,Hungary,More concerned than excited (2),33,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",33.242600950453955,33.23529411764706,33.90011744952873,0.24260095045395502,True
+Q31,Hungary,Equally concerned and excited (3),47,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",46.67963328622037,47.25490196078431,47.60292533253755,-0.32036671377962733,True
+Q31,Hungary,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",1020,"Pew weight, within country",1.9395699736253176,1.7647058823529411,,-0.06043002637468242,True
+Q31,Italy,More excited than concerned (1),12,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",12.165787612369654,15.29294935451837,12.369869943044126,0.16578761236965356,True
+Q31,Italy,More concerned than excited (2),50,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",49.54565061619742,43.29692154915591,50.376783969393216,-0.4543493838025796,True
+Q31,Italy,Equally concerned and excited (3),37,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",36.63872768575419,40.615690168818276,37.25334608756267,-0.3612723142458094,True
+Q31,Italy,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",1007,"Pew weight, within country",1.6498340856787372,0.7944389275074478,,-0.35016591432126276,True
+Q31,Netherlands,More excited than concerned (1),16,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",16.36107377193241,16.400000000000002,16.59747613077379,0.36107377193241064,True
+Q31,Netherlands,More concerned than excited (2),34,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",33.787219661326645,35.199999999999996,34.27541368440671,-0.21278033867335466,True
+Q31,Netherlands,Equally concerned and excited (3),48,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",48.42737941616257,47.099999999999994,49.127110184819514,0.427379416162573,True
+Q31,Netherlands,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1000,"Pew weight, within country",1.4243271505783897,1.3,,0.42432715057838966,True
+Q31,Poland,More excited than concerned (1),15,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",15.249369649971293,16.766467065868262,16.288298091735346,0.24936964997129252,True
+Q31,Poland,More concerned than excited (2),37,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",36.66054107912436,34.63073852295409,39.15819702765292,-0.3394589208756429,True
+Q31,Poland,Equally concerned and excited (3),42,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",41.71171606142088,42.71457085828344,44.553504880611726,-0.28828393857912005,True
+Q31,Poland,DK/Refused (8/9),6,Topline p. 48,"all respondents, DK/Ref in base",1002,"Pew weight, within country",6.378373209483473,5.888223552894212,,0.3783732094834731,True
+Q31,Spain,More excited than concerned (1),19,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",19.018815240306424,20.87912087912088,19.652339467090627,0.018815240306423675,True
+Q31,Spain,More concerned than excited (2),39,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",39.27993366823084,35.56443556443556,40.5883637302971,0.2799336682308393,True
+Q31,Spain,Equally concerned and excited (3),38,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",38.47759302344955,41.95804195804196,39.75929680261226,0.47759302344955046,True
+Q31,Spain,DK/Refused (8/9),3,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",3.22365806801319,1.5984015984015985,,0.2236580680131901,True
+Q31,Sweden,More excited than concerned (1),22,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",22.079005018515794,24.175824175824175,22.605313276693842,0.07900501851579378,True
+Q31,Sweden,More concerned than excited (2),31,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",30.77543936507156,27.57242757242757,31.509048867551932,-0.2245606349284408,True
+Q31,Sweden,Equally concerned and excited (3),45,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",44.81730538720358,46.15384615384615,45.885637855754226,-0.18269461279641774,True
+Q31,Sweden,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",2.328250229209078,2.097902097902098,,0.3282502292090781,True
+Q31,UK,More excited than concerned (1),13,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",13.394987903065262,12.326043737574553,13.644510741065988,0.3949879030652621,True
+Q31,UK,More concerned than excited (2),39,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",39.25109899190455,37.67395626242545,39.98227140400253,0.25109899190454854,True
+Q31,UK,Equally concerned and excited (3),46,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",45.5251715492796,48.111332007952285,46.373217854931475,-0.4748284507204019,True
+Q31,UK,DK/Refused (8/9),2,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",1.8287415557505884,1.8886679920477136,,-0.1712584442494116,True
+Q31,Australia,More excited than concerned (1),13,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",12.645314569940744,12.24712957900492,12.676227255881829,-0.3546854300592557,True
+Q31,Australia,More concerned than excited (2),49,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",49.18088480916224,50.191361399671955,49.30111220548374,0.1808848091622366,True
+Q31,Australia,Equally concerned and excited (3),38,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",37.92993716438836,37.23346090759978,38.022660538634426,-0.07006283561163684,True
+Q31,Australia,DK/Refused (8/9),0,Topline p. 48,"all respondents, DK/Ref in base",1829,"Pew weight, within country",0.24386345650864646,0.3280481137233461,,0.24386345650864646,True
+Q31,India,More excited than concerned (1),16,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",16.403292029936516,18.335684062059237,22.05556202566168,0.4032920299365159,True
+Q31,India,More concerned than excited (2),19,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",18.76026171913969,19.464033850493653,25.22469972545708,-0.23973828086030835,True
+Q31,India,Equally concerned and excited (3),39,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",39.209033133322244,41.26939351198872,52.71973824888123,0.2090331333222437,True
+Q31,India,DK/Refused (8/9),26,Topline p. 48,"all respondents, DK/Ref in base",3545,"Pew weight, within country",25.627413117601538,20.930888575458393,,-0.37258688239846194,True
+Q31,Indonesia,More excited than concerned (1),14,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",13.855465030743899,13.111545988258316,14.61309084166738,-0.14453496925610132,True
+Q31,Indonesia,More concerned than excited (2),32,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",31.52002177382914,32.19178082191781,33.24355700009076,-0.4799782261708607,True
+Q31,Indonesia,Equally concerned and excited (3),49,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",49.43994396820223,50.391389432485326,52.14335215824186,0.43994396820222903,True
+Q31,Indonesia,DK/Refused (8/9),5,Topline p. 48,"all respondents, DK/Ref in base",1022,"Pew weight, within country",5.184569227224739,4.305283757338552,,0.18456922722473923,True
+Q31,Japan,More excited than concerned (1),16,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",15.739828860199102,16.202783300198806,15.955501693578837,-0.2601711398008977,True
+Q31,Japan,More concerned than excited (2),28,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",28.054711335306152,28.82703777335984,28.439127146753517,0.05471133530615191,True
+Q31,Japan,Equally concerned and excited (3),55,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",54.8537452829355,53.77733598409543,55.60537115966764,-0.146254717064501,True
+Q31,Japan,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1006,"Pew weight, within country",1.3517145215592445,1.1928429423459244,,0.35171452155924454,True
+Q31,South Korea,More excited than concerned (1),22,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",22.31140548863458,25.239923224568138,22.425218471398413,0.3114054886345805,True
+Q31,South Korea,More concerned than excited (2),16,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",16.025615781828797,15.451055662188098,16.10736424602511,0.025615781828797424,True
+Q31,South Korea,Equally concerned and excited (3),61,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",61.15545643757325,58.92514395393474,61.46741728257646,0.15545643757324967,True
+Q31,South Korea,DK/Refused (8/9),1,Topline p. 48,"all respondents, DK/Ref in base",1042,"Pew weight, within country",0.5075222919633727,0.3838771593090211,,-0.49247770803662727,True
+Q31,Israel,More excited than concerned (1),29,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",28.852308163285443,27.655310621242485,34.2624572060564,-0.1476918367145572,True
+Q31,Israel,More concerned than excited (2),21,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",21.200937030367346,23.446893787575153,25.17636348607966,0.20093703036734567,True
+Q31,Israel,Equally concerned and excited (3),34,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",34.15644236543262,31.563126252505008,40.56117930786393,0.1564423654326177,True
+Q31,Israel,DK/Refused (8/9),16,Topline p. 48,"all respondents, DK/Ref in base",998,"Pew weight, within country",15.790312440914589,17.334669338677354,,-0.20968755908541148,True
+Q31,Turkey,More excited than concerned (1),19,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",19.44412048524572,21.278625954198475,24.167495226611443,0.444120485245719,True
+Q31,Turkey,More concerned than excited (2),26,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",26.217099025026652,27.003816793893133,32.585768845842665,0.21709902502665201,True
+Q31,Turkey,Equally concerned and excited (3),35,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",34.794451641925896,37.69083969465649,43.24673592754588,-0.205548358074104,True
+Q31,Turkey,DK/Refused (8/9),20,Topline p. 48,"all respondents, DK/Ref in base",1048,"Pew weight, within country",19.54432884780171,14.026717557251908,,-0.45567115219828835,True
+Q31,Kenya,More excited than concerned (1),17,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",16.82004838304699,15.72926596758818,18.616023620392017,-0.17995161695300865,True
+Q31,Kenya,More concerned than excited (2),31,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",30.883058299838055,31.935176358436607,34.180623603865094,-0.11694170016194505,True
+Q31,Kenya,Equally concerned and excited (3),43,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",42.649423621289515,44.804575786463296,47.203352775742886,-0.3505763787104854,True
+Q31,Kenya,DK/Refused (8/9),10,Topline p. 48,"all respondents, DK/Ref in base",1049,"Pew weight, within country",9.647469695825443,7.530981887511916,,-0.35253030417455733,True
+Q31,Nigeria,More excited than concerned (1),20,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",20.463455866205194,21.11861137897782,25.634994927990906,0.4634558662051944,True
+Q31,Nigeria,More concerned than excited (2),24,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",23.61539539084851,23.43297974927676,29.5834948419768,-0.3846046091514914,True
+Q31,Nigeria,Equally concerned and excited (3),36,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",35.747401580863205,36.54773384763742,44.781510230032296,-0.25259841913679537,True
+Q31,Nigeria,DK/Refused (8/9),20,Topline p. 48,"all respondents, DK/Ref in base",1037,"Pew weight, within country",20.17374716208311,18.900675024108004,,0.17374716208311014,True
+Q31,South Africa,More excited than concerned (1),18,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",18.280251387158692,18.343949044585987,20.366507091908137,0.28025138715869247,True
+Q31,South Africa,More concerned than excited (2),30,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",29.685398211892497,29.617834394904456,33.07328003340971,-0.3146017881075025,True
+Q31,South Africa,Equally concerned and excited (3),42,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",41.790788776293304,40.76433121019109,46.560212874682165,-0.20921122370669565,True
+Q31,South Africa,DK/Refused (8/9),10,Topline p. 48,"all respondents, DK/Ref in base",1570,"Pew weight, within country",10.2435616246555,11.273885350318471,,0.24356162465550035,True
+Q31,Argentina,More excited than concerned (1),13,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",12.885119065531134,12.687312687312687,13.749002022293466,-0.11488093446886616,True
+Q31,Argentina,More concerned than excited (2),39,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",39.43529213749463,39.76023976023976,42.07923175491414,0.4352921374946277,True
+Q31,Argentina,Equally concerned and excited (3),41,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",41.396347618003,41.158841158841156,44.17176622279241,0.39634761800299856,True
+Q31,Argentina,DK/Refused (8/9),6,Topline p. 48,"all respondents, DK/Ref in base",1001,"Pew weight, within country",6.283241178971251,6.393606393606394,,0.28324117897125056,True
+Q31,Brazil,More excited than concerned (1),10,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",9.7476929799319,9.401709401709402,10.280874604759097,-0.25230702006810013,True
+Q31,Brazil,More concerned than excited (2),48,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",47.86700028051337,49.572649572649574,50.485240826015904,-0.1329997194866266,True
+Q31,Brazil,Equally concerned and excited (3),37,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",37.19915628713714,35.42260208926876,39.23388456922499,0.19915628713714284,True
+Q31,Brazil,DK/Refused (8/9),5,Topline p. 48,"all respondents, DK/Ref in base",1053,"Pew weight, within country",5.186150452417592,5.60303893637227,,0.18615045241759187,True
+Q31,Mexico,More excited than concerned (1),13,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",12.585950628843033,11.238095238095239,13.338564405024314,-0.41404937115696683,True
+Q31,Mexico,More concerned than excited (2),35,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",34.638062456974446,37.42857142857143,36.70934684018222,-0.3619375430255545,True
+Q31,Mexico,Equally concerned and excited (3),47,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",47.13359727367675,46.19047619047619,49.952088754793465,0.13359727367674878,True
+Q31,Mexico,DK/Refused (8/9),6,Topline p. 48,"all respondents, DK/Ref in base",1050,"Pew weight, within country",5.64238964050576,5.142857142857142,,-0.3576103594942399,True

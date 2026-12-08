@@ -1,0 +1,3 @@
+added item,added to,countries,test N,prevalence,AP demographics,AP wider attitudes,AP with item added,gain from item (AP),gain 95% CI,"demographics − attitudes, item included (AP)",gap 95% CI,verdict
+"left–right self-placement (Q101a, 0–6)",Wider attitudes,19,4898,0.3799510004083299,0.5233648906157318,0.4804688137684172,0.4899275911776619,0.009458777409244667,"[+0.002, +0.017]",0.03343729943806989,"[+0.013, +0.055]",demographics still better
+internet use (Q105),Demographics,23,6137,0.3392537070229754,0.47401451351389134,0.4361275480063813,0.4803749371683487,0.006360423654457381,"[+0.001, +0.012]",0.04424738916196741,"[+0.028, +0.060]",demographics still better
